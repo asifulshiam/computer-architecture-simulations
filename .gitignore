@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# PDFs
+*.pdf
+
+# Logisim temporary files
+*.tmp
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
