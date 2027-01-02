@@ -314,7 +314,7 @@ In the initial design (`LP5.circ`), the Write Register address for the WB stage 
 4. For Exp-08, open **`LP5_2.circ`** — this is the corrected and complete version
 5. Experiments that use subcircuits (Exp-06, 07, 08) will load all subcircuits automatically from within the same `.circ` file
 
-> **Note:** These files use Logisim Evolution format. They are not compatible with the original (unmaintained) Logisim by Carl Burch.
+> **Note:** These files were saved with the original Logisim 2.7.1. Logisim Evolution opens them too, in compatibility mode, after an "old file format" warning.
 
 ---
 
